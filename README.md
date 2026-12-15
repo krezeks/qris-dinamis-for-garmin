@@ -62,3 +62,7 @@ The app generates QR codes on-device with a chunked encoder (`QrEncoder.mc`) tha
 ## Support
 
 QRIS Dinamis is free. If it helps your business, you can support development here: https://trakteer.id/tasri_taz
+
+## License
+
+MIT — see [LICENSE](LICENSE). The companion QRIS to Text tool bundles [jsQR](https://github.com/cozmo/jsQR), which is licensed under Apache-2.0.
